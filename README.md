@@ -11,7 +11,7 @@
 
 > **Beta** — A single-binary Kubernetes attack path engine for authorized security assessments.
 
-Drop it into a compromised pod, run it, and get a map of every realistic escalation path — from your current foothold to cluster-admin, node access, secret theft, and cloud IAM roles.
+Drop it into a compromised pod, run it, and get a map of every realistic escalation path, from your current foothold to cluster-admin, node access, secret theft, and cloud IAM roles.
 
 ---
 
